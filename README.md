@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/logo.png" alt="PCBai Logo" width="200"/>
+</div>
+
 # PCBai
 
 ## Intelligent PCB Design Through Conversational Engineering
